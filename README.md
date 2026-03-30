@@ -121,7 +121,7 @@ two visualization tiles:
 
 **Tile 1 — Top Drugs by Adverse Event Reports** (categorical distribution)
 - Bar chart showing top drugs ranked by total report count
-- Highlights high-signal drugs like OXYCONTIN, ZANTAC, STELARA
+- Highlights high-signal drugs like DUPIXENT, HUMIRA, RINVOQ
 - Source: `faers_mart.mart_drug_adverse_events`
 
 **Tile 2 — Quarterly Adverse Event Trend** (temporal distribution)
