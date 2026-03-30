@@ -1,0 +1,31 @@
+# Environment
+.env
+*.env
+
+# Data files (don't commit raw data to GitHub)
+data/
+*.parquet
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# GCP credentials (NEVER commit these)
+*.json
+service-account*.json
+credentials*.json
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store

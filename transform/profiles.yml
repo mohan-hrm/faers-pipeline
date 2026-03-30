@@ -1,0 +1,11 @@
+faers_pipeline:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth                        # uses your gcloud auth login
+      project: "{{ env_var('GCP_PROJECT') }}"
+      dataset: faers
+      threads: 4
+      timeout_seconds: 300
+      location: US
